@@ -1,4 +1,4 @@
-Proyecto 3: Limpieza y aislamiento
+Proyecto 3:
 
 - [[Hardening del kernel en Ubuntu Server]]
 - [[Limpieza y aislamiento — Windows 11]] 
