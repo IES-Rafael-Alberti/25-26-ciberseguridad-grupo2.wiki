@@ -1,5 +1,3 @@
-# Proyecto 3: Limpieza y aislamiento — Windows 11 (VM)
-
 ## Índice
 
 - [1. Objetivo y alcance](#1-objetivo-y-alcance)
