@@ -1,3 +1,42 @@
+
+<img width="998" height="846" alt="1" src="https://github.com/user-attachments/assets/b0f3e006-0e23-40ee-82b2-28c453ff0d1e" />
+<img width="710" height="504" alt="2" src="https://github.com/user-attachments/assets/1991dec2-b9aa-45a8-91ea-f5e07645881c" />
+<img width="676" height="250" alt="3" src="https://github.com/user-attachments/assets/6b56b1b2-f063-43e7-856e-1130586d19b5" />
+<img width="578" height="21" alt="4" src="https://github.com/user-attachments/assets/41eef0b8-7681-4868-98e7-9c100a5cfbad" />
+<img width="392" height="86" alt="5" src="https://github.com/user-attachments/assets/cb1fbaa3-574d-4895-b19f-2dcbe0f0b0b8" />
+<img width="865" height="327" alt="6" src="https://github.com/user-attachments/assets/df5c3d9d-fb7d-4400-a508-fec3dec2cf7f" />
+<img width="1134" height="308" alt="7" src="https://github.com/user-attachments/assets/1e2f656e-93d1-4c63-84cd-a9ecb8244349" />
+<img width="855" height="484" alt="8" src="https://github.com/user-attachments/assets/b12566ae-d8cd-4214-a0bb-e47b02803fda" />
+<img width="1047" height="58" alt="9" src="https://github.com/user-attachments/assets/d15afd73-511c-4b91-a932-8178b0e4e365" />
+<img width="1123" height="136" alt="10" src="https://github.com/user-attachments/assets/34654d61-e835-409e-b7b8-892410e8ccfc" />
+<img width="656" height="103" alt="11" src="https://github.com/user-attachments/assets/e5bfc5fc-90b9-49de-86c7-93cdfcd37ca5" />
+<img width="626" height="63" alt="12" src="https://github.com/user-attachments/assets/ba50ab8f-247e-4cfd-b5de-998e04eebea8" />
+<img width="758" height="286" alt="13" src="https://github.com/user-attachments/assets/9868d6b0-7c3e-4aea-88c2-2f11d73cad78" />
+<img width="819" height="268" alt="14" src="https://github.com/user-attachments/assets/5c1522c5-aacc-4492-90ba-1e51d10f58f2" />
+<img width="1246" height="555" alt="15" src="https://github.com/user-attachments/assets/40d6040a-8742-4e83-a874-2f709404f669" />
+<img width="632" height="548" alt="16" src="https://github.com/user-attachments/assets/34196386-4fb4-44f3-9d94-111e172c72be" />
+<img width="366" height="43" alt="17" src="https://github.com/user-attachments/assets/375e9a84-37f1-4cab-b0e5-678c47e12b8f" />
+
+<img width="1370" height="960" alt="1Script de Win11Debloat" src="https://github.com/user-attachments/assets/410afce6-936b-4442-877b-b450d6020291" />
+<img width="1920" height="1027" alt="2Interfaz Win11Debloat" src="https://github.com/user-attachments/assets/a327ed0f-cf4c-4821-9196-eb5dc3c4a29a" />
+<img width="1370" height="960" alt="3AppRenival 1" src="https://github.com/user-attachments/assets/2a4f38c5-6fd3-4c56-8d92-799df5d17b4e" />
+<img width="1370" height="960" alt="4AppRemoval 2" src="https://github.com/user-attachments/assets/ebc1b643-17c5-4116-9ba3-00a2a3632d64" />
+<img width="989" height="728" alt="5System Tweaks 1" src="https://github.com/user-attachments/assets/d2d285af-18fb-4b24-a681-5f94b971abc8" />
+<img width="989" height="728" alt="6System Tweaks 2" src="https://github.com/user-attachments/assets/c36ef162-6e57-4a2b-bb39-47fb1070b2a2" />
+<img width="989" height="728" alt="7Cambios 1" src="https://github.com/user-attachments/assets/6e3b25d0-76d1-419a-84bb-ca386ab2dbf0" />
+<img width="989" height="728" alt="8Cambios 2" src="https://github.com/user-attachments/assets/c1922270-6b20-4069-934c-3be24a188527" />
+<img width="989" height="728" alt="9Aplicando 1" src="https://github.com/user-attachments/assets/46a2ef38-24b9-45f6-af73-39ec67c53429" />
+<img width="989" height="728" alt="10Aplicando 2" src="https://github.com/user-attachments/assets/e37320a8-7bd7-450a-80c3-9c72dfa7c229" />
+<img width="980" height="1048" alt="11Des Protocolo SMB" src="https://github.com/user-attachments/assets/1fa2379c-6bd5-4bc6-8e1b-b86ce868fac6" />
+<img width="980" height="1048" alt="12Des Servicio Experiencia Usuario" src="https://github.com/user-attachments/assets/f54100cb-7874-4c84-81db-d9d40a9e5cc4" />
+<img width="980" height="1048" alt="13AislamientoNucleo" src="https://github.com/user-attachments/assets/93d6803d-763c-417d-ae7e-c326e3bb5f4e" />
+<img width="1920" height="1027" alt="14Propiedades Ethernet Des Paquete Qos y respondedor y controlador deteccion topologias" src="https://github.com/user-attachments/assets/553b0681-3474-43d5-acf2-6892f3c3ef83" />
+<img width="1920" height="1027" alt="15Des NetBios" src="https://github.com/user-attachments/assets/46437584-b317-4010-959e-48f6050e4a9d" />
+<img width="1920" height="1027" alt="16Des Prog de tareas Customer Expirence" src="https://github.com/user-attachments/assets/85811c62-3b74-4078-b35c-52d12bd9de8c" />
+<img width="1920" height="1027" alt="17Des Prog de tareas Application Expirence png" src="https://github.com/user-attachments/assets/c542fc23-b26d-46fa-af55-912d1ef07ebb" />
+<img width="1920" height="1027" alt="18Minimo de apps de arranque" src="https://github.com/user-attachments/assets/21d9298f-83f6-48e6-8932-cfeb1f9a63e7" />
+<img width="1920" height="1027" alt="19Des HIBERNACION" src="https://github.com/user-attachments/assets/d89a6f2c-7463-4725-a073-7dea053da715" />
+
 # Wiki — Proyecto 3 (Hardening Linux)
 
 ## Índice
