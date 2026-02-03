@@ -1,1 +1,5 @@
-Welcome to the 25-26-ciberseguridad-grupo2 wiki!
+Proyecto 3: Limpieza y aislamiento
+
+- [[Proyecto 3: Limpieza y aislamiento — Linux]]
+- [[Proyecto 3: Limpieza y aislamiento — Windows 11]] 
+- [[Reparto de tareas]]
