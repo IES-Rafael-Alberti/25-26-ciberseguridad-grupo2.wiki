@@ -1,15 +1,3 @@
-Documentación del **Proyecto 3: Limpieza y aislamiento**, centrada en la **parte de Windows**: dejar una **máquina virtual de Windows 11** lo más **limpia** posible para un uso de **navegación web** y **ofimática básica**, reduciendo:
-
-- Aplicaciones innecesarias (bloatware)
-- Componentes y sugerencias publicitarias
-- Telemetría y rastreo (dentro de lo razonable)
-- Servicios y protocolos prescindibles
-- Tareas programadas y elementos de inicio no necesarios
-
-Restricción del documento: **no se incluyen comandos de terminal**.
-
----
-
 ## Índice
 
 1. [Fundamentación teórica (resumen)](#fundamentación-teórica-resumen)
